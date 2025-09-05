@@ -1,0 +1,11 @@
+:root {
+    --bg-color: #282828;
+    --text-color: #eeeeee;
+    --font-size: 16px;
+}
+
+body {
+    font-family: "Hasklug Nerd Font Mono", monospace;
+    background-color: var(--bg-color);
+    color: var(--text-color)
+}
