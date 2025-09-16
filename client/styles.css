@@ -1,11 +1,46 @@
 :root {
     --bg-color: #282828;
+    --bg-sec-color: #555555;
     --text-color: #eeeeee;
-    --font-size: 16px;
+    --font-size: 1.3rem;
+    --font-family: "Hasklug Nerd Font Mono", monospace;
 }
 
 body {
-    font-family: "Hasklug Nerd Font Mono", monospace;
+    font-family: var(--font-family);
     background-color: var(--bg-color);
-    color: var(--text-color)
+    color: var(--text-color);
+    font-size: var(--font-size);
 }
+
+#main {
+    background: olivedrab;
+    border-radius: 0.3rem;
+    padding: 1rem 1rem;
+    display: flexbox;
+    max-width: 80%;
+    max-height: 80%;
+    margin: 3rem auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+.item {
+    display: flex;
+    font-size: calc(var(--font-size)*1.1);
+    background: var(--bg-color);
+    border-radius: 0.3em;
+}
+
+.item input {
+    scale: 150%;
+    margin: 2rem;
+}
+
+.item:has(input[type="checkbox"]:checked) {
+    text-decoration: line-through;  
+    background: var(--bg-sec-color);
+}
+/* TODO: transitions/animations, later */
